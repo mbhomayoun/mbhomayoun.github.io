@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastSyncedAt": "2026-11-22T10:23:21.737007Z",
+  "lastSyncedAt": "2026-11-29T11:05:43.449485Z",
   "openAlexAuthorId": "A5120058838",
   "scholarAuthorId": "",
   "posts": [],
@@ -47,7 +47,7 @@
       "id": "oa-W7204581607",
       "title": "A Policy Framework for Energy in the Industry and Technology Sector",
       "authors": "Hossein Heirani, Mohammad Reza Akbari, Mohammad Bagher Homayoun",
-      "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "venue": "بهبود مدیریت",
       "year": 2025,
       "type": "Journal",
       "citations": 0,
@@ -58,15 +58,15 @@
         "Technology policy"
       ],
       "abstract": "This study aims to provide policy recommendations for the revision of national energy policies from the perspective of the industry and technology sector. By examining global and national trends, the research identifies the requirements and policies relevant to sustainable energy development and novel technologies. A qualitative mixed-methods approach was employed, comprising content analysis of high-level policy documents, comparative studies of selected countries, and semi-structured interviews with experts. The study's theoretical framework is founded on the categorization of policies into mission-oriented and diffusion-oriented types. To analyze diffusion-oriented policies, the functions of the \"Technological Innovation System\" (TIS) framework were utilized. The results indicate that diffusion-oriented policies should focus on enhancing efficiency, knowledge development, and technolo",
-      "keyFinding": "Automatically synced from OpenAlex (DOAJ (DOAJ: Directory of Open Access Journals), 2025).",
-      "bibtex": "@article{W7204581607,\n  title={A Policy Framework for Energy in the Industry and Technology Sector},\n  author={Hossein Heirani, Mohammad Reza Akbari, Mohammad Bagher Homayoun},\n  journal={DOAJ (DOAJ: Directory of Open Access Journals)},\n  year={2025},\n  doi={10.22034/jmi.2025.537444.3223}\n}",
+      "keyFinding": "Automatically synced from OpenAlex (بهبود مدیریت, 2025).",
+      "bibtex": "@article{W7204581607,\n  title={A Policy Framework for Energy in the Industry and Technology Sector},\n  author={Hossein Heirani, Mohammad Reza Akbari, Mohammad Bagher Homayoun},\n  journal={بهبود مدیریت},\n  year={2025},\n  doi={10.22034/jmi.2025.537444.3223}\n}",
       "pdfUrl": "https://doi.org/10.22034/jmi.2025.537444.3223"
     },
     {
       "id": "oa-W7204600241",
       "title": "Providing the conceptual framework of Energy consumption optimization fund; A policy solution to reduce energy waste",
       "authors": "Hossein Heirani, Mohammad Bagher Homayoun, Mohammad Reza Akbari, Hamid Heidari, Amirhossein Sohankar, Sayyed Majid Miri Larimi",
-      "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "venue": "بهبود مدیریت",
       "year": 2024,
       "type": "Journal",
       "citations": 0,
@@ -77,8 +77,8 @@
         "Environmental economics"
       ],
       "abstract": "Iran, being the primary possessor of hydrocarbon reserves globally, exhibits significantly higher energy intensity in comparison to its regional counterparts, with a consistent upward trajectory observed in recent years. Moreover, the per capita energy consumption in Iran surpasses that of its neighbors, with an estimated 30% of the country's energy output going to waste. The identified challenges are rooted in the underlying causes and factors, prompting the classification of solutions into two fundamental categories: price-based and non-price-based approaches. Within the scope of this study, a comprehensive remedy is proposed, focusing on the establishment of an energy consumption optimization fund. This proposal is substantiated by an in-depth examination of historical solutions implemented in various countries, alongside an analysis of Iran's past initiatives, employing the semi-stru",
-      "keyFinding": "Automatically synced from OpenAlex (DOAJ (DOAJ: Directory of Open Access Journals), 2024).",
-      "bibtex": "@article{W7204600241,\n  title={Providing the conceptual framework of Energy consumption optimization fund; A policy solution to reduce energy waste},\n  author={Hossein Heirani, Mohammad Bagher Homayoun, Mohammad Reza Akbari, Hamid Heidari, Amirhossein Sohankar, Sayyed Majid Miri Larimi},\n  journal={DOAJ (DOAJ: Directory of Open Access Journals)},\n  year={2024},\n  doi={10.22034/jmi.2024.451038.3080}\n}",
+      "keyFinding": "Automatically synced from OpenAlex (بهبود مدیریت, 2024).",
+      "bibtex": "@article{W7204600241,\n  title={Providing the conceptual framework of Energy consumption optimization fund; A policy solution to reduce energy waste},\n  author={Hossein Heirani, Mohammad Bagher Homayoun, Mohammad Reza Akbari, Hamid Heidari, Amirhossein Sohankar, Sayyed Majid Miri Larimi},\n  journal={بهبود مدیریت},\n  year={2024},\n  doi={10.22034/jmi.2024.451038.3080}\n}",
       "pdfUrl": "https://doi.org/10.22034/jmi.2024.451038.3080"
     }
   ],
